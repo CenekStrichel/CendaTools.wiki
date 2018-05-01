@@ -8,9 +8,11 @@ I recommend turning on AutoKey and Only Insert Needed if you want to use this sc
 There is also a menu for keying separate channels with the same keying logic:
 Just add a hotkey command: “wm.call_menu” with “ANIM_MT_insert_keyframes_menu” parameter in Input Preferences.
 
+**AutoIK & Flip**
 
+![autoik](https://user-images.githubusercontent.com/8094238/39474558-dafc4516-4d54-11e8-9295-1ed147c45623.png)
 
-In View3D you can also find **Auto IK** button. Auto IK - standard auto ik, only in headbar because it is faster :) I am using a hotkey for this function, but it is great as a state indicator too.
+In View3D you can also find Auto IK button. Auto IK - standard auto ik, only in headbar because it is faster :) I am using a hotkey for this function, but it is great as a state indicator too.
 
 Button next to this one is “Copy and Paste Flipped”. Yes it is super simple and my first script ever :) But I very often need to copy and paste flipped. So it is done in one step.
 
