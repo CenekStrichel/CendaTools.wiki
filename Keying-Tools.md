@@ -27,6 +27,8 @@ Locomotion in action:
 
 ![pic14 - locomotion](https://user-images.githubusercontent.com/8094238/39474459-676e1d5e-4d54-11e8-87a2-a39fa86cb560.gif)
 
+***
+
 **Location** Timeline header, View3D header, Dopesheet (only selected mode) header
 
 **Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_keying_tools.py
