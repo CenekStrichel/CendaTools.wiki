@@ -12,7 +12,7 @@
 [Quick Motion Path](https://github.com/CenekStrichel/CendaTools/wiki/Quick-Motion-Paths)
 
 ### Physics
-[Bake & Unbake RG](https://github.com/CenekStrichel/CendaTools/wiki/Bake-&-Unbake-Rigidbody)
+[Bake & Unbake Rigid Body](https://github.com/CenekStrichel/CendaTools/wiki/Bake-&-Unbake-Rigidbody)
 
 ### Rigging
 [Bone Renamer](https://github.com/CenekStrichel/CendaTools/wiki/Bones-Renamer)
