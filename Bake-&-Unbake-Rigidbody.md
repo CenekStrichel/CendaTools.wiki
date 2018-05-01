@@ -4,6 +4,8 @@ It saves all your settings to the object and later loads them back. You can even
 
 ![pic3 - bake unbake](https://user-images.githubusercontent.com/8094238/39473587-dc36719a-4d4f-11e8-9bc8-9f853ca37e7e.jpg)
 
+***
+
 **Location** (Tool Panel) Physics > Rigid Body Settings
 
 **Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_bake_unbake.py
