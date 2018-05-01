@@ -13,3 +13,7 @@ _Sensitivity_ - if Auto Sensitivity is False, this value is used
 _Auto Sensitivity_ - sensitivity is taken from timerange length
 
 _End Drag_ - You have to use the same mouse button used to start dragging
+
+**Location** View3D + drag mouse
+
+**Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_change_frame.py
