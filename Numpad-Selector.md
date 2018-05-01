@@ -36,3 +36,10 @@ Now some line-by-line explanation:
 
 * Changing manipulator - change manipulator in viewport
 * Auto IK - turn ON / OFF for auto IK setting
+
+
+***
+
+**Location** Armature Properties + Set hotkey with 'view3d.num_select'
+
+**Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_numpad_selector.py
