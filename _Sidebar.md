@@ -1,9 +1,13 @@
 ### Animation
 [Camera Rig](https://github.com/CenekStrichel/CendaTools/wiki/Camera-Rig)
 
-[Offset Animation](https://github.com/CenekStrichel/CendaTools/wiki/Offset-Animation)
-
 [Change Frame](https://github.com/CenekStrichel/CendaTools/wiki/Change-Frame-(drag))
+
+[Keying Tools](https://github.com/CenekStrichel/CendaTools/wiki/Keying-Tools)
+
+[Numpad Selector](https://github.com/CenekStrichel/CendaTools/wiki/Numpad-Selector)
+
+[Offset Animation](https://github.com/CenekStrichel/CendaTools/wiki/Offset-Animation)
 
 [Quick Motion Path](https://github.com/CenekStrichel/CendaTools/wiki/Quick-Motion-Paths)
 
@@ -12,3 +16,14 @@
 
 ### Rigging
 [Bone Renamer](https://github.com/CenekStrichel/CendaTools/wiki/Bones-Renamer)
+
+[IK Setup](https://github.com/CenekStrichel/CendaTools/wiki/IK-Setup)
+
+[Rig Switcher](https://github.com/CenekStrichel/CendaTools/wiki/Rig-Switcher)
+
+### Others
+[Change Layout](https://github.com/CenekStrichel/CendaTools/wiki/Change-Layout-Switcher)
+
+[Export FBX](https://github.com/CenekStrichel/CendaTools/wiki/Export-FBX)
+
+[Render Region](https://github.com/CenekStrichel/CendaTools/wiki/Render-Region)
