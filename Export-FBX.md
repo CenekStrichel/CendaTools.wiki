@@ -1,4 +1,4 @@
-During game development you are doing so many changes and it is very tedious to constantly click FILE > EXPORT > FBX > set preset > find your file, etc. So here is a ### ### one-button solution.
+During game development you are doing so many changes and it is very tedious to constantly click FILE > EXPORT > FBX > set preset > find your file, etc. So here is a one-button solution.
 
 ![export](https://user-images.githubusercontent.com/8094238/39473172-bbf9884c-4d4d-11e8-903e-6e504d75cb1d.png)
 
@@ -16,4 +16,4 @@ Brackets "[" "]" in the name means that current object export is overriden.
 
 ![exportoverridepanel](https://user-images.githubusercontent.com/8094238/39473344-ab692a9a-4d4e-11e8-9d3b-a0cccb8fa097.png)
 
-Download: https://github.com/CenekStrichel/CendaTools/blob/master/cs_export_fbx.py
+**Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_export_fbx.py
