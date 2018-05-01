@@ -1,4 +1,6 @@
 ### Animation
+[Auto Frame F-Curve](https://github.com/CenekStrichel/CendaTools/wiki/Auto-Frame-F-Curve)
+
 [Camera Rig](https://github.com/CenekStrichel/CendaTools/wiki/Camera-Rig)
 
 [Change Frame](https://github.com/CenekStrichel/CendaTools/wiki/Change-Frame-(drag))
