@@ -1,4 +1,7 @@
-Welcome to the CendaTools wiki!
+## Welcome to the CendaTools wiki!
+Check manual for more info
 
-If you want to support me .. you can ;) 
-https://www.paypal.me/cenek
+## Donate
+If you like the addon and want to support me and the addon, you can [donate on paypal](https://www.paypal.me/cenek).
+
+
