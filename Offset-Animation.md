@@ -8,6 +8,8 @@ Some older example
 
 ![pic5 - offset](https://user-images.githubusercontent.com/8094238/39474098-8f0ee7f0-4d52-11e8-865e-82d87a49134a.gif)
 
+***
+
 **Location** Tools > Offset Animation
 
 **Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_offset_animation.py
