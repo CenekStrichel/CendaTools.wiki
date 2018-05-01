@@ -16,4 +16,6 @@ Brackets "[" "]" in the name means that current object export is overriden.
 
 ![exportoverridepanel](https://user-images.githubusercontent.com/8094238/39473344-ab692a9a-4d4e-11e8-9d3b-a0cccb8fa097.png)
 
+***
+
 **Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_export_fbx.py
