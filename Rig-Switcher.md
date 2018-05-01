@@ -1,3 +1,5 @@
+![pic8 - rig switcher in action](https://user-images.githubusercontent.com/8094238/39474194-077b61aa-4d53-11e8-84ea-84e09be28576.gif)
+
 I really love Modes in Blender (Pose, Edit, Weight) But if you want to make any changes, you still have to modify too many things. You need different bone layers for Pose, different layers for Weight, etc. Sometimes it is also better to change the draw display. Rig switcher is doing this in one step. It also hides lower LODs or makes meshes unselectable during Posing.
 
 **Setup**
@@ -12,9 +14,6 @@ I really love Modes in Blender (Pose, Edit, Weight) But if you want to make any 
 
 Add “wm.call_menu_pie” to Input Preferences with the parameter: “VIEW3D_MT_rig_switcher_menu” in 3D View section.
 
-**Rig switcher in action**
-
-![pic8 - rig switcher in action](https://user-images.githubusercontent.com/8094238/39474194-077b61aa-4d53-11e8-84ea-84e09be28576.gif)
 
 ***
 
