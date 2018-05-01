@@ -10,4 +10,9 @@ Let's see wiki pages for more info.
 ## Donate
 If you like the addons and want to support me, you can donate on [paypal](https://www.paypal.me/cenek)
 
+This kitten will cry, if you don't support me! :-D
+
+![cute-kitten-copy](https://user-images.githubusercontent.com/8094238/39491413-9fe3b300-4d8c-11e8-81fe-258edaf5698e.jpg)
+
+
 
