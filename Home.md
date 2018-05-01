@@ -8,6 +8,6 @@ You can also check my work on my [website](http://www.cenda.cz/).
 Check wiki pages for more info.
 
 ## Donate
-If you like the addon and want to support me and the addon, you can [donate on paypal](https://www.paypal.me/cenek).
+If you like the addons and want to support me, you can donate on [paypal](https://www.paypal.me/cenek)
 
 
