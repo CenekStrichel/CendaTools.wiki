@@ -9,9 +9,8 @@ Location: Timeline
 * Playback/Restore - normal + previs
 * Autoframe for F-Curve
 * Reset/Expand for animation
-* FrameCurve
-* DisplaySwitcher
-* ManipulatorSwitcher
+* Display Switcher
+* Manipulator Switcher
 * NLA Cut strip
 * Text - Show all operation
 * NLA Tweak Range
@@ -23,5 +22,4 @@ Location: Timeline
 * uv tools
 * smart modes
 * modeling context tools 
-* camera rig
-* layout switchter
+
