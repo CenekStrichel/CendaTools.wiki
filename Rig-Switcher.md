@@ -16,6 +16,8 @@ Add “wm.call_menu_pie” to Input Preferences with the parameter: “VIEW3D_MT
 
 ![pic8 - rig switcher in action](https://user-images.githubusercontent.com/8094238/39474194-077b61aa-4d53-11e8-84ea-84e09be28576.gif)
 
+***
+
 **Location** Setup is in the Armature settings, Pie menu command must be added to the Input Preferences
 
 **Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_rig_switcher.py
