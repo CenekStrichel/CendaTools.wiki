@@ -4,7 +4,7 @@ Because I used many types of 3D software before Blender, I really don't like the
 With this behaviour I can use Autokey for only keying the modified channels and also add my own static keys.
 I recommend turning on **AutoKey** and **Only Insert Needed** if you want to use this script.
 
-For use my keying system, assign this command "pose.key_all_unlocked" to your favourite hotkey.
+For use my keying system with Armature, assign command "pose.key_all_unlocked" to your favourite hotkey.
 
 There is also a menu for keying separate channels with the same keying logic:
 Just add a hotkey command: "wm.call_menu" with "ANIM_MT_insert_keyframes_menu" parameter in **Input Preferences**.
