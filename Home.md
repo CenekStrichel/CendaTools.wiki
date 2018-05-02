@@ -1,4 +1,4 @@
-## Welcome to the Cenda Tools wiki!
+## Welcome to the Cenda Tools!
 
 [![Youtube video](https://user-images.githubusercontent.com/8094238/39499354-9764d166-4dad-11e8-968f-935c7840fbd2.jpg)](https://www.youtube.com/watch?v=UgZRYvR_cFk)
 
