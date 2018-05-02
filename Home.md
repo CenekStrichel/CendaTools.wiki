@@ -9,6 +9,8 @@ I am not using any auto-assign hotkeys, because I use my custom hotkeys in Blend
 You can also check my work on [website](http://www.cenda.cz/).
 
 Let's see wiki pages for more info.
+## Forum
+[BlenderArtists](https://blenderartists.org/forum/showthread.php?405910-Addon-Cenda-Tools)
 
 ## Donate
 If you like the addons and want to support me, you can donate on [paypal](https://www.paypal.me/cenek)
