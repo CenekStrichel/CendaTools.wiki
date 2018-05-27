@@ -18,4 +18,6 @@ Brackets "[" "]" in the name means that current object export is overriden.
 
 ***
 
+**Location** 3D View header & Properties (Scene settings) & Properties (Object settings)
+
 **Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_export_fbx.py
