@@ -26,6 +26,8 @@
 ### Rendering
 [Render Region](https://github.com/CenekStrichel/CendaTools/wiki/Render-Region)
 
+[Render Debug](https://github.com/CenekStrichel/CendaTools/wiki/Render-Debug)
+
 ### Others
 [Change Layout](https://github.com/CenekStrichel/CendaTools/wiki/Change-Layout-Switcher)
 
