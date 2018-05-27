@@ -6,4 +6,6 @@ Warning button is also displayed on the 3D view header.
 
 ***
 
+**Location** Properties Editor > Render Tab > Render Debug
+
 **Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_render_debug.py
