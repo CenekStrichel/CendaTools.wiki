@@ -4,6 +4,6 @@ It is practically the same as ordinary Motion Paths Calculate, but without the f
 
 ***
 
-**Location** Tools > Quick Motion Paths
+**Location** Tool > Quick Motion Paths
 
 **Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_quick_motion_path.py
