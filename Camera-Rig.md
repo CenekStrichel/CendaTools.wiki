@@ -2,7 +2,7 @@ My own camera rig. All parameters are on the Armature so you can animate it toge
 
 ![add camera](https://user-images.githubusercontent.com/8094238/39476903-e74f4922-4d5d-11e8-9dea-df2648974633.png)
 
-![rig](https://user-images.githubusercontent.com/8094238/39476909-e8bd30f8-4d5d-11e8-8224-44a061aba120.jpg)
+![rig](https://user-images.githubusercontent.com/8094238/40585068-6228b4fa-61ac-11e8-81a7-1e1dea671e94.png)
 
 
 ***
