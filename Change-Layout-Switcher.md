@@ -17,4 +17,6 @@ Blender 2.8 solve this problem, so this script will be depricated. It can be sti
 
 ***
 
+**Location** Info header
+
 **Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_layout_switcher.py
