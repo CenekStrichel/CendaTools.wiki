@@ -10,6 +10,6 @@ Some older example
 
 ***
 
-**Location** Tools > Offset Animation
+**Location** Tool > Offset Animation
 
 **Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_offset_animation.py
