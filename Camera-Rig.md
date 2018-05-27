@@ -6,6 +6,8 @@ My own camera rig. All parameters are on the Armature so you can animate it toge
 
 
 ***
+**Location** 3D View > Add > Armature > Camera Rig
 
 **Download Script** https://github.com/CenekStrichel/CendaTools/blob/master/cs_camera_rig.py
+
 **Download Blend** https://github.com/CenekStrichel/CendaTools/blob/master/cs_camera_rig.blend
