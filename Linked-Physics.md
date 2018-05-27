@@ -4,4 +4,6 @@ Linked objects, with Cloth or Softbody simulation has disabled settings for Star
 
 ***
 
+**Location** (Tool Panel) Physics > Linked Physics
+
 **Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_physics_linked.py
