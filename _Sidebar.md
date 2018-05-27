@@ -16,6 +16,8 @@
 ### Physics
 [Bake & Unbake Rigid Body](https://github.com/CenekStrichel/CendaTools/wiki/Bake-&-Unbake-Rigidbody)
 
+[Linked Physics](https://github.com/CenekStrichel/CendaTools/wiki/Linked-Physics)
+
 ### Rigging
 [Bone Renamer](https://github.com/CenekStrichel/CendaTools/wiki/Bones-Renamer)
 
