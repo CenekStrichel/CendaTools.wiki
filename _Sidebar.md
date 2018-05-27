@@ -13,6 +13,8 @@
 
 [Quick Motion Path](https://github.com/CenekStrichel/CendaTools/wiki/Quick-Motion-Paths)
 
+[Bake Constraint](https://github.com/CenekStrichel/CendaTools/wiki/Bake-Constraint)
+
 ### Physics
 [Bake & Unbake Rigid Body](https://github.com/CenekStrichel/CendaTools/wiki/Bake-&-Unbake-Rigidbody)
 
