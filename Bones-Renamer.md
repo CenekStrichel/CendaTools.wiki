@@ -4,6 +4,6 @@ I very often need to duplicate extremities for animals. This is a simple rename 
 
 ***
 
-**Location** Tools > Bones Renamer (Armature Edit Mode)
+**Location** Tool > Bones Renamer (Armature Edit Mode)
 
 **Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_bones_rename.py
