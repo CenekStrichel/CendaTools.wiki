@@ -23,9 +23,10 @@
 
 [Rig Switcher](https://github.com/CenekStrichel/CendaTools/wiki/Rig-Switcher)
 
+### Rendering
+[Render Region](https://github.com/CenekStrichel/CendaTools/wiki/Render-Region)
+
 ### Others
 [Change Layout](https://github.com/CenekStrichel/CendaTools/wiki/Change-Layout-Switcher)
 
 [Export FBX](https://github.com/CenekStrichel/CendaTools/wiki/Export-FBX)
-
-[Render Region](https://github.com/CenekStrichel/CendaTools/wiki/Render-Region)
