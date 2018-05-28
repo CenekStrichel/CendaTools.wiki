@@ -1,4 +1,4 @@
-Fast settings of Preview Range by marker on timeline. You need 2 markers or more.
+Fast settings of Preview Range by markers on the timeline. You need 2 markers or more.
 
 ![camshot](https://user-images.githubusercontent.com/8094238/40619263-a92a5226-6294-11e8-940f-1e2e5b5b5ffc.gif)
 
