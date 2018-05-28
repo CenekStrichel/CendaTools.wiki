@@ -15,6 +15,8 @@
 
 [Bake Constraint](https://github.com/CenekStrichel/CendaTools/wiki/Bake-Constraint)
 
+[Camera Shot](https://github.com/CenekStrichel/CendaTools/wiki/Camera-Shot)
+
 ### Physics
 [Bake & Unbake Rigid Body](https://github.com/CenekStrichel/CendaTools/wiki/Bake-&-Unbake-Rigidbody)
 
