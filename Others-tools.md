@@ -11,14 +11,12 @@ Location: View3D right panel
 * NLA Cut strip (NLA Tools)
 * Text - Show all operation
 * NLA Tweak Range
-* Header - Toggle Quad
-* Header - Simplify
+* Toggle Quad in Header
+* Simplify in Header 
 * Set range by current frame
-* Header - Culling
+* Culling - Header
 
 * uv tools
 * smart modes
 * modeling context tools 
-
-* audio toggle
 
