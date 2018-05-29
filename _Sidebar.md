@@ -40,3 +40,5 @@
 [Export FBX](https://github.com/CenekStrichel/CendaTools/wiki/Export-FBX)
 
 [Audio Toggle](https://github.com/CenekStrichel/CendaTools/wiki/Audio-Toggle)
+
+[Viewport Toggles](https://github.com/CenekStrichel/CendaTools/wiki/Viewport-Toggles)
