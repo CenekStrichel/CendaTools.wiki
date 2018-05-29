@@ -38,3 +38,5 @@
 [Change Layout](https://github.com/CenekStrichel/CendaTools/wiki/Change-Layout-Switcher)
 
 [Export FBX](https://github.com/CenekStrichel/CendaTools/wiki/Export-FBX)
+
+[Audio Toggle](https://github.com/CenekStrichel/CendaTools/wiki/Audio-Toggle)
