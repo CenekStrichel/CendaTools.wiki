@@ -3,15 +3,12 @@ This tools must be documented else
 * Fast change for ortho view
 Location: View3D right panel
 
-* Switching shot between markers
-Location: Timeline
 
 * Playback/Restore - normal + previs
-* Autoframe for F-Curve
 * Reset/Expand for animation
 * Display Switcher
 * Manipulator Switcher
-* NLA Cut strip
+* NLA Cut strip (NLA Tools)
 * Text - Show all operation
 * NLA Tweak Range
 * Header - Toggle Quad
@@ -22,4 +19,6 @@ Location: Timeline
 * uv tools
 * smart modes
 * modeling context tools 
+
+* audio toggle
 
