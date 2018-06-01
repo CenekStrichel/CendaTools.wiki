@@ -17,6 +17,8 @@
 
 [Camera Shot](https://github.com/CenekStrichel/CendaTools/wiki/Camera-Shot)
 
+[Playblast](https://github.com/CenekStrichel/CendaTools/wiki/Playblast)
+
 ### Physics
 [Bake & Unbake Rigid Body](https://github.com/CenekStrichel/CendaTools/wiki/Bake-&-Unbake-Rigidbody)
 
