@@ -1,4 +1,8 @@
-It change output settings to MP4, make OpenGL render animation and play with Animation Player. After render output settings is returned back. Set your player in the File > User Preferences > File > Animation Player. I recommend Djv.
+It change output settings to MP4, make OpenGL render animation and play with Animation Player. 
+
+After rendering previous settings is returned back. 
+
+Set your player in the File > User Preferences > File > Animation Player. I recommend Djv.
 
 It is just another one click solution.
 
