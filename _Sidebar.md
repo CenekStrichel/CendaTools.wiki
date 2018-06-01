@@ -44,3 +44,5 @@
 [Audio Toggle](https://github.com/CenekStrichel/CendaTools/wiki/Audio-Toggle)
 
 [Viewport Toggles](https://github.com/CenekStrichel/CendaTools/wiki/Viewport-Toggles)
+
+[Ortho View](https://github.com/CenekStrichel/CendaTools/wiki/Ortho-View)
