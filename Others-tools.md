@@ -15,3 +15,4 @@ Location: View3D right panel
 * uv tools
 * smart modes
 * modeling context tools
+* Add Mist Pass
