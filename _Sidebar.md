@@ -32,7 +32,7 @@
 [Rig Switcher](https://github.com/CenekStrichel/CendaTools/wiki/Rig-Switcher)
 
 ### Rendering
-[Render Region](https://github.com/CenekStrichel/CendaTools/wiki/Render-Region)
+[Render Tools](https://github.com/CenekStrichel/CendaTools/wiki/Render-Tools)
 
 [Render Debug](https://github.com/CenekStrichel/CendaTools/wiki/Render-Debug)
 
