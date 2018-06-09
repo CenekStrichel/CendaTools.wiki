@@ -36,6 +36,8 @@
 
 [Render Debug](https://github.com/CenekStrichel/CendaTools/wiki/Render-Debug)
 
+[Render Batch](https://github.com/CenekStrichel/CendaTools/wiki/Render-Batch)
+
 ### Others
 [Change Layout](https://github.com/CenekStrichel/CendaTools/wiki/Change-Layout-Switcher)
 
