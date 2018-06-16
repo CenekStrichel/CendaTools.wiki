@@ -19,6 +19,8 @@
 
 [Playblast](https://github.com/CenekStrichel/CendaTools/wiki/Playblast)
 
+[NLA Tools](https://github.com/CenekStrichel/CendaTools/wiki/NLA-Tools)
+
 ### Physics
 [Bake & Unbake Rigid Body](https://github.com/CenekStrichel/CendaTools/wiki/Bake-&-Unbake-Rigidbody)
 
