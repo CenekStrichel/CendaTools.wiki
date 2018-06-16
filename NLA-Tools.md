@@ -2,6 +2,14 @@
 
 Set Preview Range in timeline and View selected for all animation editor with this custom Tweak command. It is ideal for loop animation. You can also solo track with star icon.
 
+![image](https://user-images.githubusercontent.com/8094238/41500862-2c9b9638-719a-11e8-8f53-8d3750b094b1.png)
+
+* Star Button - Solo tweaked track
+* Disabled - No change during tweak
+* Preview Range - Just set Preview Range by clip duration
+* View Selected - Frame all kayframes in all editors
+* Preview & View - Set Preview Range and View Selected together
+
 ![preview](https://user-images.githubusercontent.com/8094238/41497797-35d16ecc-715d-11e8-821b-31320372308f.gif)
 
 Add command "nla.tweak_and_range" under NLA Editor > NLA Generic in Input Preferences
