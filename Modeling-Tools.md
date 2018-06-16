@@ -1,0 +1,40 @@
+This addon call right command by selected components during modelling. So you don't have to use so many hotkeys.
+Add these command to hotkey under Input > 3D View > Mesh
+
+![image](https://user-images.githubusercontent.com/8094238/41497992-2fa58b82-7162-11e8-8df2-49938ce86875.png)
+
+## TOOL 1
+
+_command "mesh.tool_1"_
+
+**VERTEX**
+
+* 1 vertex call _Dissolve_
+
+* 2+ vertices call _Merge_
+
+**EDGE**
+
+* First try call _Fill Grid_, if it is not possible it call classic _Fill_
+
+## TOOL 2
+
+_command "mesh.tool_2"_
+
+**VERTEX**
+
+* 2+ vertices make _Path Connect_
+
+**EDGE**
+
+* _Dissolve_
+
+**FACE**
+
+* show UV map menu
+
+***
+
+**Location** Hotkeys
+
+**Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_modeling.py
