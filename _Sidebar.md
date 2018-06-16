@@ -52,3 +52,5 @@
 [Ortho View](https://github.com/CenekStrichel/CendaTools/wiki/Ortho-View)
 
 [Set Editor Settings](https://github.com/CenekStrichel/CendaTools/wiki/Set-Editor-Settings)
+
+[Modeling Tools](https://github.com/CenekStrichel/CendaTools/wiki/Modeling-Tools)
