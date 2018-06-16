@@ -31,7 +31,7 @@ _command "mesh.tool_2"_
 
 **FACE**
 
-* show UV map menu
+* Show UV map menu
 
 ***
 
