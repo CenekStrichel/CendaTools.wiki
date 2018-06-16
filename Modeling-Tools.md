@@ -1,4 +1,4 @@
-This addon call right command by selected components during modeling. So you don't have to use so many hotkeys.
+This addon call right command by selected context (components) during modeling. So you don't have to use so many hotkeys.
 Add these command to hotkey under Input > 3D View > Mesh
 
 ![image](https://user-images.githubusercontent.com/8094238/41497992-2fa58b82-7162-11e8-8df2-49938ce86875.png)
