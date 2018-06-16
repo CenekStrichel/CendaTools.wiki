@@ -6,4 +6,8 @@ Add command "graph.channels_select_and_frame" under Animation Channel and bind i
 
 ![frame](https://user-images.githubusercontent.com/8094238/39491123-7bb99e46-4d8b-11e8-8355-04a54e88b6bc.jpg)
 
+***
+
+**Location** Hotkey
+
 **Download** https://github.com/CenekStrichel/CendaTools/blob/master/cs_tools.py
