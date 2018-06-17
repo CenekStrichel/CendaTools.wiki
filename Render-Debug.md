@@ -4,6 +4,8 @@ Warning button is also displayed on the 3D view header.
 
 ![render debug](https://user-images.githubusercontent.com/8094238/40585074-88391e32-61ac-11e8-9a70-b917c9f38721.jpg)
 
+[Enlarge preview](https://user-images.githubusercontent.com/8094238/40585074-88391e32-61ac-11e8-9a70-b917c9f38721.jpg)
+
 ***
 
 **Location** Properties Editor > Render Tab > Render Debug
