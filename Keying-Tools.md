@@ -26,6 +26,8 @@ Button next to this one is **Copy and Paste Flipped**. Yes it is super simple an
 
 ![dopesheet](https://user-images.githubusercontent.com/8094238/39516293-d7e1a562-4dfc-11e8-90bd-f5bbac169d25.jpg)
 
+[Enlarge preview](https://user-images.githubusercontent.com/8094238/39516293-d7e1a562-4dfc-11e8-90bd-f5bbac169d25.jpg)
+
 In the Dopesheet there are tools for locomotion animation. Rember to check **Only selected** and animate just one side of the character. Then select the animated bones and click on **Offset** to get offsetted locomotion (offset is taken from frame range) OR disable **Auto** to have a mirrored locomotion with custom offset frame.
 
 **Mirror Action** will just copy and paste flipped animation keys. So when your character is walking forward left, it will change to forward right. The script does a very simple thing, but it is used so often, it saves quite some time.
