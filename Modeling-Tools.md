@@ -23,7 +23,7 @@ _command "mesh.tool_1"_
 
 ## TOOL 2
 
-![image](https://user-images.githubusercontent.com/8094238/41512920-62d20080-7293-11e8-870c-d66ccecefc0a.png)
+![image](https://user-images.githubusercontent.com/8094238/41512950-e28d6b98-7293-11e8-842a-b33771c41076.png)
 
 _command "mesh.tool_2"_
 
