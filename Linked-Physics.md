@@ -2,6 +2,8 @@ Linked objects, with Cloth or Softbody simulation has disabled settings for Star
 
 ![linkedphysics](https://user-images.githubusercontent.com/8094238/40585457-4ba308aa-61b3-11e8-9616-d4888a8bdc33.gif)
 
+[Enlarge preview](https://user-images.githubusercontent.com/8094238/40585457-4ba308aa-61b3-11e8-9616-d4888a8bdc33.gif)
+
 ***
 
 **Location** (Tool Panel) Physics > Linked Physics
