@@ -4,6 +4,7 @@ My own camera rig. All parameters are on the Armature so you can animate it toge
 
 ![rig](https://user-images.githubusercontent.com/8094238/40585068-6228b4fa-61ac-11e8-81a7-1e1dea671e94.png)
 
+[Enlarge preview](https://user-images.githubusercontent.com/8094238/40585068-6228b4fa-61ac-11e8-81a7-1e1dea671e94.png)
 
 ***
 **Location** 3D View > Add > Armature > Camera Rig
