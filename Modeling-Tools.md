@@ -15,7 +15,7 @@ _command "mesh.tool_1"_
 
 **EDGE**
 
-* First try call _Fill Grid_, if it is not possible it call classic _Fill_ with triangles
+* First try to call _Fill Grid_, if it is not possible it call classic _Fill_ with triangles
 
 ## TOOL 2
 
