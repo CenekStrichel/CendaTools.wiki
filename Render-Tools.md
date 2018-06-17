@@ -10,8 +10,6 @@ Add hotkey to 3D View section. Command: "view3d.render_region"
 
 _command_ "view3d.render_region"
 
-_Known limitation! It works only when you drag from left up corner to down right_
-
 # Render without File Output
 
 ![image](https://user-images.githubusercontent.com/8094238/41194438-8c552aaa-6c1b-11e8-884d-3952f06df829.png)
