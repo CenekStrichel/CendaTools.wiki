@@ -1,9 +1,11 @@
 This addon call right command by selected context (components) during modeling. So you don't have to use so many hotkeys.
 Add these command to hotkey under Input > 3D View > Mesh
 
-![image](https://user-images.githubusercontent.com/8094238/41497992-2fa58b82-7162-11e8-8df2-49938ce86875.png)
+
 
 ## TOOL 1
+
+![image](https://user-images.githubusercontent.com/8094238/41497992-2fa58b82-7162-11e8-8df2-49938ce86875.png)
 
 _command "mesh.tool_1"_
 
@@ -17,7 +19,11 @@ _command "mesh.tool_1"_
 
 * First try to call _Fill Grid_, if it is not possible it call classic _Fill_ with triangles
 
+
+
 ## TOOL 2
+
+![image](https://user-images.githubusercontent.com/8094238/41512920-62d20080-7293-11e8-870c-d66ccecefc0a.png)
 
 _command "mesh.tool_2"_
 
