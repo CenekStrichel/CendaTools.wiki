@@ -4,11 +4,9 @@ Render region like in the Softimage. Press some key and drag to define. You don'
 
 ![renderregion](https://user-images.githubusercontent.com/8094238/41512238-ad4a13e0-7285-11e8-9aab-0014d9c671f5.gif)
 
-Add your hotkey to File > User Preferences > Input > 3D View (Global) with command: "view3d.render_region"
+Add your hotkey to File > User Preferences > Input > 3D View (Global) with command: _"view3d.render_region"_
 
 ![hotkey](https://user-images.githubusercontent.com/8094238/39477904-fcfba60a-4d60-11e8-9b5a-3f18c3aaea30.jpg)
-
-_command_ "view3d.render_region"
 
 # Render without File Output
 
