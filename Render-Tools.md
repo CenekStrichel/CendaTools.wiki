@@ -14,7 +14,7 @@ Add your hotkey to File > User Preferences > Input > 3D View (Global) with comma
 
 Disable all File Output in Node Editor during render, so your output files are not rewrited.
 
-_command_ "render.render_without_fileoutput"
+command _"render.render_without_fileoutput"_
 
 ***
 
