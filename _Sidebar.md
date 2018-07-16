@@ -21,6 +21,8 @@
 
 [NLA Tools](https://github.com/CenekStrichel/CendaTools/wiki/NLA-Tools)
 
+[Animation Editor Switcher](https://github.com/CenekStrichel/CendaTools/wiki/Animation-Editor-Switcher)
+
 ### Physics
 [Bake & Unbake Rigid Body](https://github.com/CenekStrichel/CendaTools/wiki/Bake-&-Unbake-Rigidbody)
 
