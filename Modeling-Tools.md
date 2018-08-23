@@ -1,5 +1,5 @@
 This addon call right command by selected context (components) during modeling. So you don't have to use so many hotkeys.
-Add these command to hotkey under Input > 3D View > Mesh
+Add these commands to hotkeys under Input > 3D View > Mesh
 
 
 
