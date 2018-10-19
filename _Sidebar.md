@@ -29,6 +29,8 @@
 [Linked Physics](https://github.com/CenekStrichel/CendaTools/wiki/Linked-Physics)
 
 ### Rigging
+[Bone Color](https://github.com/CenekStrichel/CendaTools/wiki/Bone-Color)
+
 [Bone Renamer](https://github.com/CenekStrichel/CendaTools/wiki/Bones-Renamer)
 
 [IK Setup](https://github.com/CenekStrichel/CendaTools/wiki/IK-Setup)
