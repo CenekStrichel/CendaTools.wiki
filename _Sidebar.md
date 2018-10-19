@@ -24,6 +24,8 @@
 [Animation Editor Switcher](https://github.com/CenekStrichel/CendaTools/wiki/Animation-Editor-Switcher)
 
 ### Physics
+[Cache Manager](https://github.com/CenekStrichel/CendaTools/wiki/Cache-Manager)
+
 [Bake & Unbake Rigid Body](https://github.com/CenekStrichel/CendaTools/wiki/Bake-&-Unbake-Rigidbody)
 
 [Linked Physics](https://github.com/CenekStrichel/CendaTools/wiki/Linked-Physics)
