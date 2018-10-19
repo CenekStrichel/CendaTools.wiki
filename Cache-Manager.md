@@ -1,8 +1,8 @@
-Simple manager for cached file from smoke simulation. You can do:
+Simple manager for cached files from smoke simulation. You can do:
 * Set initial state (Save/Load) - simulation can start in the middle
-* Delete cache files
-* Open folder with cache
-* Play once (for similation)
+* Delete cache files - initial state can be still loaded
+* Open folder with cache - for manual manage
+* Play once (for similation) - you need it for simulation with initial state and then use "Current Cache to Bake"
 
 ![smoke_cache2](https://user-images.githubusercontent.com/8094238/47230147-b1392680-d3c9-11e8-8e43-bdf69de02ff2.gif)
 
