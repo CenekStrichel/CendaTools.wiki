@@ -3,7 +3,7 @@
 
 [Camera Rig](https://github.com/CenekStrichel/CendaTools/wiki/Camera-Rig)
 
-[Change Frame](https://github.com/CenekStrichel/CendaTools/wiki/Change-Frame-(drag))
+[Change Frame (Drag)](https://github.com/CenekStrichel/CendaTools/wiki/Change-Frame-(drag))
 
 [Keying Tools](https://github.com/CenekStrichel/CendaTools/wiki/Keying-Tools)
 
